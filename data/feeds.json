@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-11-27T12:03:48.544635+00:00",
-  "totalArticles": 314,
+  "lastUpdated": "2026-11-28T12:03:09.577479+00:00",
+  "totalArticles": 310,
   "articles": [
+    {
+      "title": "Agentic disruption recovery for airlines on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agentic-disruption-recovery-for-airlines-on-azure/ba-p/4577378",
+      "published": "2026-11-27T14:44:17+00:00",
+      "summary": "The business problem Disruption is a network problem: 44% of Europe's average departure delay in 2025 was knock-on delay from earlier flights [1]. Lisbon, on one runway near capacity, was the least punctual of Europe's 30 busiest airports [2]. A minute of delay at the gate costs an airline about...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "simon10"
+    },
     {
       "title": "Run Slurm on Kubernetes with Slinky",
       "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/run-slurm-on-kubernetes-with-slinky/ba-p/4577289",
@@ -2782,51 +2791,6 @@
       "blog": "Microsoft Developers Blog",
       "blogId": "msdevblog",
       "author": "Waldek Mastykarz"
-    },
-    {
-      "title": "Upgrade Azure CycleCloud Slurm Node OS Images Without Recreating the VM Scale Set",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/upgrade-azure-cyclecloud-slurm-node-os-images-without-recreating/ba-p/4568581",
-      "published": "2026-10-29T04:41:47+00:00",
-      "summary": "Overview Operating-system image updates in an Azure CycleCloud Slurm cluster are not the same as installing ordinary packages inside a running node. A CycleCloud Slurm node is typically an instance in an Azure Virtual Machine Scale Set (VMSS), and the VMSS model defines the image from which its OS...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "vinilv"
-    },
-    {
-      "title": "Preparing for your next certification could start with your Visual Studio Subscription",
-      "link": "https://devblogs.microsoft.com/visualstudio/preparing-for-your-next-certification-could-start-with-your-visual-studio-subscription/",
-      "published": "2026-10-28T22:30:00+00:00",
-      "summary": "Are you thinking about earning a Microsoft certification to help advance your career, build on your existing skills, or meet new requirements at work? If so, you may already be wondering where to start. Which courses, labs, and hands-on exercises will help you prepare? How much time will it take to...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "James Rempt"
-    },
-    {
-      "title": "Publish Visual Studio Marketplace extensions securely with Trusted Publishing",
-      "link": "https://devblogs.microsoft.com/blog/trusted-publishing-visual-studio-marketplace/",
-      "published": "2026-10-28T16:59:00+00:00",
-      "summary": "Publish Visual Studio Code and Visual Studio extensions from GitHub Actions or Azure Pipelines without storing a long-lived personal access token.",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Lynn Dai"
-    },
-    {
-      "title": "Growing our connector ecosystem with 500+ Microsoft Sentinel connectors",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/growing-our-connector-ecosystem-with-500-microsoft-sentinel/ba-p/4567832",
-      "published": "2026-10-28T16:00:00+00:00",
-      "summary": "Connecting the modern security environment Having spent years working across Microsoft's cloud, AI, and customer-facing organizations. I have seen that technology delivers the greatest value when it works with the environments customers already operate. That's especially true in cybersecurity. Most...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "alihob"
-    },
-    {
-      "title": "Azure SDK Release (October 2026)",
-      "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-october-2026/",
-      "published": "2026-10-28T15:00:44+00:00",
-      "summary": "October's Azure SDK highlights include Azure Core authentication updates, managed identity improvements for Python and Java, and the first stable Cosmos DB libraries for Rust. The post Azure SDK Release (October 2026) appeared first on Azure SDK Blog.",
-      "blog": "Azure SDK Blog",
-      "blogId": "azuresdkblog",
-      "author": "Sandeep Sen"
     }
   ]
 }
