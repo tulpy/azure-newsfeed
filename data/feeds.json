@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-11-28T12:03:09.577479+00:00",
+  "lastUpdated": "2026-11-29T12:03:34.132044+00:00",
   "totalArticles": 310,
   "articles": [
+    {
+      "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335",
+      "published": "2026-11-28T11:09:22+00:00",
+      "summary": "Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a support worker who completes the form with them, and many reports include a photo. Asset history, approved repair guidance, contractor availability and...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Jiri Binko"
+    },
     {
       "title": "Agentic disruption recovery for airlines on Azure",
       "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agentic-disruption-recovery-for-airlines-on-azure/ba-p/4577378",
@@ -2467,15 +2476,6 @@
       "blog": "AKS Blog",
       "blogId": "aksblog",
       "author": "Microsoft"
-    },
-    {
-      "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335",
-      "published": "2026-11-07T20:50:12+00:00",
-      "summary": "Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a support worker who completes the form with them, and many reports include a photo. Asset history, approved repair guidance, contractor availability and...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko"
     },
     {
       "title": "Repairs and Renovation Should Not Compete Blindly for the Same Capacity",
