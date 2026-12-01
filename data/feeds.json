@@ -1,7 +1,196 @@
 {
-  "lastUpdated": "2026-11-30T12:03:34.061699+00:00",
-  "totalArticles": 306,
+  "lastUpdated": "2026-12-01T12:04:35.209841+00:00",
+  "totalArticles": 323,
   "articles": [
+    {
+      "title": "Enterprise Live Migrations is now generally available",
+      "link": "https://devblogs.microsoft.com/devops/elm/",
+      "published": "2026-12-01T02:01:57+00:00",
+      "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We’re excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we’ve encouraged customers to move their repositories from...",
+      "blog": "Azure DevOps Blog",
+      "blogId": "azuredevops",
+      "author": "Soo Stahl"
+    },
+    {
+      "title": "Everything released in November 2026 for Azure Developer CLI",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/",
+      "published": "2026-12-01T00:44:52+00:00",
+      "summary": "The November recap for the Azure Developer CLI (`azd`) . The Microsoft Foundry extension is generally available, and a new Azure Logic Apps Standard extension (preview) packages Logic Apps projects. Extension authors can use infrastructure layers and stable deployment-hook messages. `azd update`...",
+      "blog": "Azure SDK Blog",
+      "blogId": "azuresdkblog",
+      "author": "Kristen Womack"
+    },
+    {
+      "title": "Join us for the vector data support preview in Microsoft Planetary Computer Pro",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-for-the-vector-data-support-preview-in-microsoft/ba-p/4574190",
+      "published": "2026-11-30T21:46:30+00:00",
+      "summary": "A telecommunications provider planning coverage for a remote region needs to identify mountains above 3,000 meters within its service area before evaluating candidate relay sites. Answering that question should not require the network planning team to download, prepare and filter an entire regional...",
+      "blog": "Planetary Computer",
+      "blogId": "microsoft-planetary-computer-blog",
+      "author": "BrentEHarris"
+    },
+    {
+      "title": "Enterprise GitHub Governance & Agentic Development Reference Architecture and Workshop",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/enterprise-github-governance-agentic-development-reference/ba-p/4575986",
+      "published": "2026-11-30T20:31:38+00:00",
+      "summary": "Key takeaways Treat an AI agent as a bounded non-human actor, not as an extension of a developer's authority. Separate three decisions: accept the change, build the artifact, and authorize production deployment. Treat workflow files, third-party Actions, runners, tokens, secrets, and environments...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Madhur_Shukla"
+    },
+    {
+      "title": "Autonomy is a permission, not a prompt",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/autonomy-is-a-permission-not-a-prompt/ba-p/4577802",
+      "published": "2026-11-30T20:20:31+00:00",
+      "summary": "Designing agentic trade-finance examination inside a regulator's boundary About this article. This article is written from the author's perspective as an Enterprise Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own. It is not...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Baptiste Ohanes"
+    },
+    {
+      "title": "From Inbox to Event Stream: Scalable Email Processing Pipeline with Microsoft Graph and Azure",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-inbox-to-event-stream-scalable-email-processing-pipeline/ba-p/4576577",
+      "published": "2026-11-30T20:14:47+00:00",
+      "summary": "Processing incoming email sounds simple until volume, shared mailboxes, and downstream business decisions enter the picture. We recently explored an event-driven approach to enterprise email processing using Microsoft Graph change notifications, Azure Event Hubs, and Azure Container Apps. The...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "jhakanahaiya"
+    },
+    {
+      "title": "Building a Trusted Ecosystem for Sovereign Private Cloud: Azure Local validated partner solutions",
+      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/building-a-trusted-ecosystem-for-sovereign-private-cloud-azure/ba-p/4567325",
+      "published": "2026-11-30T19:44:56+00:00",
+      "summary": "When organizations move critical workloads to Azure Local, the first question usually isn't about the platform. It's about everything that runs on and around it: Will my backup tool work? Can my Security Operations Center (SOC) still see the workloads it needs to monitor? Will my identity provider...",
+      "blog": "Azure Arc",
+      "blogId": "azurearcblog",
+      "author": "Bandhan"
+    },
+    {
+      "title": "Public Preview: Connect natively over IPv6 for Azure Storage",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/public-preview-connect-natively-over-ipv6-for-azure-storage/ba-p/4576695",
+      "published": "2026-11-30T19:28:09+00:00",
+      "summary": "Modern connectivity for connected devices, cloud-native applications, and data-intensive workloads, using Azure Storage. The unrelenting growth of AI-powered applications, cloud-native services, and connected devices is reshaping enterprise infrastructure, and the networks that connect them to...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "jeffpatt"
+    },
+    {
+      "title": "From Supplier Brief to Approved Campaign: A Governed Multi-Agent Architecture on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-supplier-brief-to-approved-campaign-a-governed-multi-agent/ba-p/4577951",
+      "published": "2026-11-30T19:10:55+00:00",
+      "summary": "Author: Oliver Klausen 30 November 2026 Audience: solution, cloud, platform and AI architects designing systems in which AI prepares work but accountable people authorize consequential effects. Scope and disclosure. This is a personal architecture perspective, not official Microsoft guidance, an...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "olklause"
+    },
+    {
+      "title": "Agentic governance for compliance control: a worked example",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agentic-governance-for-compliance-control-a-worked-example/ba-p/4578021",
+      "published": "2026-11-30T19:03:20+00:00",
+      "summary": "In a regulated Azure estate, most governance work is rules. When Azure Policy runs a rule, the check is cheap, instant and auditable. An AI agent running the same rule adds only cost and doubt. The bottleneck is everything rules alone cannot settle: deciding what an application needs weighing an...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "abigi"
+    },
+    {
+      "title": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
+      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
+      "published": "2026-11-30T18:56:29+00:00",
+      "summary": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK. In the AI era, those signals do double duty: they help people understand systems and give agents context...",
+      "blog": "Azure Observability",
+      "blogId": "azureobservabilityblog",
+      "author": "shayoni_seth"
+    },
+    {
+      "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
+      "published": "2026-11-30T18:22:17+00:00",
+      "summary": "By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on AKS, giving each node secondary network interfaces, which is what WEKA’s DPDK data path needs. WEKA achieved up to 5.5× higher performance than...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "JoeYostos"
+    },
+    {
+      "title": "Ignite 2026: The next era of AI starts with the infrastructure beneath it",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/ignite-2026-the-next-era-of-ai-starts-with-the-infrastructure/ba-p/4574943",
+      "published": "2026-11-30T16:31:41+00:00",
+      "summary": "By Arun Kishan, Technical Fellow and Corporate Vice President, Azure Compute Every major technology shift eventually asks whether infrastructure can turn possibility into dependable progress, and for AI, that moment is here. As organizations move beyond isolated experiments toward models,...",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "Arun Kishan"
+    },
+    {
+      "title": "New ransomware recovery guidance for Azure Cosmos DB",
+      "link": "https://devblogs.microsoft.com/cosmosdb/new-ransomware-recovery-guidance-for-azure-cosmos-db/",
+      "published": "2026-11-30T16:13:37+00:00",
+      "summary": "Practical guidance for preparing for a cyberattack and recovering a trusted environment. New ransomware recovery guidance for Azure Cosmos DB is now available on Microsoft Learn. It walks through preparing your accounts, responding to unauthorized access, selecting a clean recovery point, and...",
+      "blog": "Azure Cosmos DB Blog",
+      "blogId": "cosmosdbblog",
+      "author": "Sudhanshu Khera"
+    },
+    {
+      "title": "Build for What’s Next: A New Compatibility Model for Visual Studio Extensions",
+      "link": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
+      "published": "2026-11-30T16:00:00+00:00",
+      "summary": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio installs the right one automatically, so you can adopt new APIs without leaving earlier versions behind. The post Build for What’s Next: A New Compatibility...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "Mark Downie, Tina Schrepfer (LI)"
+    },
+    {
+      "title": "Validating private edge IoT and local AI on Azure Local before hardware arrives",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/validating-private-edge-iot-and-local-ai-on-azure-local-before/ba-p/4577116",
+      "published": "2026-11-30T14:18:45+00:00",
+      "summary": "Hardware procurement lead times do not need to block platform and network teams from validating enterprise firewalls, private DNS and identity policies. A public-IP development VM makes for a quick application demo, not a test of corporate governance. Before the site hardware arrived, I built a...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "quintindekok"
+    },
+    {
+      "title": "Domain-Specific Agents for Reinsurance: Architecture Patterns for Keeping Underwriters in Control",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/domain-specific-agents-for-reinsurance-architecture-patterns-for/ba-p/4573565",
+      "published": "2026-11-30T14:16:27+00:00",
+      "summary": "Why Reinsurance Reinsurance is insurance for insurance companies. A single flood or storm can damage thousands of insured properties in a region at the same time, leaving the insurer with a large number of claims to pay. Such a scenario could sink an insurer or put the insurer under severe...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Francis_Simy_Nazareth"
+    },
+    {
+      "title": "Agents exchange, people negotiate: A pattern for AI agents at commercial trust boundaries",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agents-exchange-people-negotiate-a-pattern-for-ai-agents-at/ba-p/4576325",
+      "published": "2026-11-30T13:49:08+00:00",
+      "summary": "About this article. This article is written from the author's perspective as a Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own. It is not official Microsoft documentation, product guidance or a product announcement. For official...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "aadrikasingh"
+    },
+    {
+      "title": "Agent-assisted bid compliance for defense contractors on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agent-assisted-bid-compliance-for-defense-contractors-on-azure/ba-p/4577573",
+      "published": "2026-11-30T13:27:06+00:00",
+      "summary": "About the data: the contractor, the tender and the ten screening cases in this post are fictional, and I wrote the cases and their expected answers myself. The demonstrator is a working build on Azure that runs on public or fictional data only. Every result below comes from it, or from its code run...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "ameetkonnur"
+    },
+    {
+      "title": "Swap the agent, keep the decision",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/swap-the-agent-keep-the-decision/ba-p/4577674",
+      "published": "2026-11-30T13:16:39+00:00",
+      "summary": "Imagine an AI agent that handles customer credit requests. Over a year, the business tunes its approval rules, raises the agent's authority step by step, builds a test set from real cases and records thousands of decisions. Then the model is retired, or a better agent comes along. What has to...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "dylandejong"
+    },
+    {
+      "title": "Modernize Legacy NAS into an Operational File Data Platform with Nasuni and Azure Storage",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/modernize-legacy-nas-into-an-operational-file-data-platform-with/ba-p/4577722",
+      "published": "2026-11-30T13:00:00+00:00",
+      "summary": "By Nick Burling, Chief Product Officer, Nasuni and Karl Rautenstrauch, Principal Partner Engagement Manager, Microsoft Recently, we highlighted how AI infrastructure demand is driving up storage media prices and stretching lead times for hardware refreshes. For file storage, that pressure lands...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "karautenMSFT"
+    },
     {
       "title": "Your server wasn’t slow, it was waiting. We fixed it with this paper",
       "link": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
@@ -10,6 +199,15 @@
       "blog": "Azure SQL Dev Corner",
       "blogId": "azuresqlblog",
       "author": "Anna Hoffman"
+    },
+    {
+      "title": "No public doors: Shipping containerized Azure functions through a fully private DevOps pipeline",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/no-public-doors-shipping-containerized-azure-functions-through-a/ba-p/4577800",
+      "published": "2026-11-30T08:02:55+00:00",
+      "summary": "Enterprise landing zones increasingly disable public network access on every PaaS service. That is the right security posture, but it breaks the default container delivery path: a Microsoft-hosted agent cannot reach a private Azure Container Registry (ACR), and a Function App cannot pull its image...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "shivanijoshi"
     },
     {
       "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
@@ -111,15 +309,6 @@
       "author": "singh_abhi"
     },
     {
-      "title": "Ignite 2026: The next era of AI starts with the infrastructure beneath it",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/ignite-2026-the-next-era-of-ai-starts-with-the-infrastructure/ba-p/4574943",
-      "published": "2026-11-25T22:26:15+00:00",
-      "summary": "Windows Remote Recovery for Azure VMsBy Arun Kishan, Technical Fellow and Corporate Vice President, Azure Compute Every major technology shift eventually asks whether infrastructure can turn possibility into dependable progress, and for AI, that moment is here. As organizations move beyond isolated...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "Arun Kishan"
-    },
-    {
       "title": "Microsoft Ignite 2026: New Sentinel Connectors Announcement",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/microsoft-ignite-2026-new-sentinel-connectors-announcement/ba-p/4565258",
       "published": "2026-11-25T21:36:10+00:00",
@@ -163,15 +352,6 @@
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "muzzimam"
-    },
-    {
-      "title": "Do inconsistent docs hurt AI coding agents?",
-      "link": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
-      "published": "2026-11-25T11:46:06+00:00",
-      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build.",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz"
     },
     {
       "title": "Measuring Freshness for Web Grounding",
@@ -298,15 +478,6 @@
       "blog": "Visual Studio Blog",
       "blogId": "visualstudio",
       "author": "James Rempt"
-    },
-    {
-      "title": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
-      "published": "2026-11-24T01:26:25+00:00",
-      "summary": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK. In the AI era, those signals do double duty: they help people understand systems and give agents context...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "shayoni_seth"
     },
     {
       "title": "Accelerate Model Loading on AKS with DACS and Run:ai Model Streamer",
@@ -883,15 +1054,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "mjranda"
-    },
-    {
-      "title": "Building a Trusted Ecosystem for Sovereign Private Cloud: Azure Local validated partner solutions",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/building-a-trusted-ecosystem-for-sovereign-private-cloud-azure/ba-p/4567325",
-      "published": "2026-11-18T20:16:04+00:00",
-      "summary": "When organizations move critical workloads to Azure Local, the first question usually isn't about the platform. It's about everything that runs on and around it: Will my backup tool work? Can my Security Operations Center (SOC) still see the workloads it needs to monitor? Will my identity provider...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Bandhan"
     },
     {
       "title": "Advancing agentic operations on Azure at Ignite 2026",
@@ -2746,15 +2908,6 @@
       "blog": "AKS Blog",
       "blogId": "aksblog",
       "author": "Microsoft"
-    },
-    {
-      "title": "Building Secure, Ephemeral GitHub Actions Runners on Azure Container Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-secure-ephemeral-github-actions-runners-on-azure/ba-p/4569209",
-      "published": "2026-11-01T07:35:00+00:00",
-      "summary": "A practical architecture using KEDA autoscaling, GitHub App authentication, private Key Vault access, Microsoft Container Registry, and GitHub OIDC Implementation guide and field learnings What this architecture delivers · A repository-scoped runner that exists only for one workflow · Automatic...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "ibrahimbaig"
     }
   ]
 }
