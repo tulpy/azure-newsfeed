@@ -1,7 +1,106 @@
 {
-  "lastUpdated": "2026-12-01T12:04:35.209841+00:00",
-  "totalArticles": 323,
+  "lastUpdated": "2026-12-02T12:04:19.891707+00:00",
+  "totalArticles": 326,
   "articles": [
+    {
+      "title": "Organize Minimal APIs for scale for large production Systems",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/organize-minimal-apis-for-scale-for-large-production-systems/ba-p/4561377",
+      "published": "2026-12-02T05:30:00+00:00",
+      "summary": "Tags: ASP.NET Core, ASP.NET Minimal APIs, .NET 10, .NET Architecture, Microservices, Middleware, Dependency Injection, OpenTelemetry, Distributed Systems, Messaging, API Design, Health Checks, Observability, Resilience, Platform Engineering Audience: Solution Architects, Principal Engineers, Lead...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "ck-prabhaker"
+    },
+    {
+      "title": "Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/reuse-your-biztalk-host-integration-artifacts-in-logic-apps/ba-p/4578480",
+      "published": "2026-12-02T03:49:40+00:00",
+      "summary": "Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microsoft Host Integration Server (HIS) has connected those IBM systems to the Windows world, and many organizations reach them from BizTalk Server through...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "hcamposu"
+    },
+    {
+      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
+      "published": "2026-12-02T02:19:55+00:00",
+      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "sanchitmehta"
+    },
+    {
+      "title": "Azure SDK Release (November 2026)",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
+      "published": "2026-12-01T21:55:37+00:00",
+      "summary": "November's Azure SDK highlights include AKS identity binding, workload identity improvements, and new voice and hosted agent capabilities in AI Projects. The post Azure SDK Release (November 2026) appeared first on Azure SDK Blog.",
+      "blog": "Azure SDK Blog",
+      "blogId": "azuresdkblog",
+      "author": "Sandeep Sen"
+    },
+    {
+      "title": "Claude Code Meets Microsoft Foundry: From Terminal to Your First AI-Assisted Coding Session",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461",
+      "published": "2026-12-01T21:30:00+00:00",
+      "summary": "Claude Code + Microsoft Foundry: a local helper, an Azure connection Imagine asking a coding assistant to explain an unfamiliar repository, trace a bug, or suggest a change without leaving your terminal. Now imagine connecting that experience to a model deployment accessed through your...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SapnaGiddegowda"
+    },
+    {
+      "title": "Gulf Air's Continuous Improvement Journey with Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gulf-air-s-continuous-improvement-journey-with-microsoft-foundry/ba-p/4574913",
+      "published": "2026-12-01T20:26:48+00:00",
+      "summary": "On November 9, Gulf Air reached a milestone: two AI agents in its Falcon Eye application—a voice agent and a chat agent—went live for users. The milestone did not come from finding one perfect prompt. Gulf Air had spent weeks building a demanding pool of evaluation questions, studying traces,...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "hanch"
+    },
+    {
+      "title": "One Invoice Workflow, Three Ways to Run It in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/one-invoice-workflow-three-ways-to-run-it-in-microsoft-foundry/ba-p/4576431",
+      "published": "2026-12-01T20:17:21+00:00",
+      "summary": "An agent harness is the software that coordinates a model, its tools, and the context it needs to do the work. If the model asks to look up an invoice, the harness handles the tool call and passes the result back. The model can then answer, ask for missing information, or request another tool. That...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SriAishwaryaMasina"
+    },
+    {
+      "title": "Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM",
+      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/not-all-tpms-are-created-equal-inside-azure-s-confidential-vtpm/ba-p/4573368",
+      "published": "2026-12-01T19:21:33+00:00",
+      "summary": "The TPM is the VM’s root of trust A Trusted Platform Module records measurements, protects cryptographic keys, and produces signed evidence about system state. Operating systems build on that foundation: disk-encryption keys can be sealed to TPM policy, relying parties can evaluate PCR quotes...",
+      "blog": "Confidential Computing",
+      "blogId": "azureconfidentialcomputingblog",
+      "author": "PushkarcMS"
+    },
+    {
+      "title": "Designing Systems with Microsoft Decision 1.1 in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/designing-systems-with-microsoft-decision-1-1-in-microsoft/ba-p/4570228",
+      "published": "2026-12-01T18:56:05+00:00",
+      "summary": "Look closely at any production AI application or multi-step enterprise agent, and a striking pattern emerges: most calls in the system aren't writing essays, summarizing books, or drafting complex code. They are making bounded decisions. Which model tier, tool, or specialist agent should handle...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "JorgeGX"
+    },
+    {
+      "title": "From Visibility to Action: Azure Arc Portal Updates at Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/from-visibility-to-action-azure-arc-portal-updates-at-ignite/ba-p/4578065",
+      "published": "2026-12-01T18:29:30+00:00",
+      "summary": "As organizations manage infrastructure across on-premises, hybrid, and multicloud environments, maintaining visibility is only part of the challenge. IT teams also need simpler ways to deploy services, strengthen security, and maintain operational resilience across their distributed estate. At...",
+      "blog": "Azure Arc",
+      "blogId": "azurearcblog",
+      "author": "George_Enninful"
+    },
+    {
+      "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
+      "published": "2026-12-01T16:55:59+00:00",
+      "summary": "By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on AKS, giving each node secondary network interfaces, which is what WEKA’s DPDK data path needs. WEKA achieved up to 5.5× higher performance than...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "JoeYostos"
+    },
     {
       "title": "Enterprise Live Migrations is now generally available",
       "link": "https://devblogs.microsoft.com/devops/elm/",
@@ -66,6 +165,15 @@
       "author": "Bandhan"
     },
     {
+      "title": "Confidential AI at rack scale: Introducing Azure’s Vera Rubin NVL72 technology preview",
+      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/confidential-ai-at-rack-scale-introducing-azure-s-vera-rubin/ba-p/4570354",
+      "published": "2026-11-30T19:38:27+00:00",
+      "summary": "Microsoft is excited to announce a technology preview of Azure Confidential Computing on NVIDIA Vera Rubin NVL72, advancing our joint engineering work with NVIDIA toward future confidential AI offerings. We are starting with Confidential Bare Metal Instances (C-BMI), a first step that brings...",
+      "blog": "Confidential Computing",
+      "blogId": "azureconfidentialcomputingblog",
+      "author": "VikasBhatia"
+    },
+    {
       "title": "Public Preview: Connect natively over IPv6 for Azure Storage",
       "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/public-preview-connect-natively-over-ipv6-for-azure-storage/ba-p/4576695",
       "published": "2026-11-30T19:28:09+00:00",
@@ -102,13 +210,13 @@
       "author": "shayoni_seth"
     },
     {
-      "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
-      "published": "2026-11-30T18:22:17+00:00",
-      "summary": "By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on AKS, giving each node secondary network interfaces, which is what WEKA’s DPDK data path needs. WEKA achieved up to 5.5× higher performance than...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "JoeYostos"
+      "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/ba-p/4574554",
+      "published": "2026-11-30T17:34:11+00:00",
+      "summary": "Human-in-the-loop for evaluation quality is now in public preview in Microsoft Foundry, announced at Microsoft Ignite on November 17, 2026. Your agent handled 10,000 conversations last week. Your team reviewed 50 and uncovered critical issues. But what happens to those findings? Too often, they end...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "YanChen"
     },
     {
       "title": "Ignite 2026: The next era of AI starts with the infrastructure beneath it",
@@ -352,6 +460,15 @@
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "muzzimam"
+    },
+    {
+      "title": "Do inconsistent docs hurt AI coding agents?",
+      "link": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+      "published": "2026-11-25T11:46:06+00:00",
+      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build.",
+      "blog": "Microsoft Developers Blog",
+      "blogId": "msdevblog",
+      "author": "Waldek Mastykarz"
     },
     {
       "title": "Measuring Freshness for Web Grounding",
@@ -705,15 +822,6 @@
       "author": "Kiran_Cherukuwada"
     },
     {
-      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
-      "published": "2026-11-20T21:38:48+00:00",
-      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "sanchitmehta"
-    },
-    {
       "title": "Databases on confidential computing: the foundation for sovereign AI",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/databases-on-confidential-computing-the-foundation-for-sovereign/ba-p/4572327",
       "published": "2026-11-20T20:42:51+00:00",
@@ -732,15 +840,6 @@
       "author": "michamcr"
     },
     {
-      "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/ba-p/4574554",
-      "published": "2026-11-20T19:16:58+00:00",
-      "summary": "Human-in-the-loop for evaluation quality is now in public preview in Microsoft Foundry, announced at Microsoft Ignite on November 17, 2026. Your agent handled 10,000 conversations last week. Your team reviewed 50 and uncovered critical issues. But what happens to those findings? Too often, they end...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "YanChen"
-    },
-    {
       "title": "Copilot Code Reviews for Azure Repos is generally available",
       "link": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
       "published": "2026-11-20T18:41:47+00:00",
@@ -748,15 +847,6 @@
       "blog": "Azure DevOps Blog",
       "blogId": "azuredevops",
       "author": "Dan Hellem"
-    },
-    {
-      "title": "Gulf Air's Continuous Improvement Journey with Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gulf-air-s-continuous-improvement-journey-with-microsoft-foundry/ba-p/4574913",
-      "published": "2026-11-20T17:28:49+00:00",
-      "summary": "On November 9, Gulf Air reached a milestone: two AI agents in its Falcon Eye application—a voice agent and a chat agent—went live for users. The milestone did not come from finding one perfect prompt. Gulf Air had spent weeks building a demanding pool of evaluation questions, studying traces,...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "hanch"
     },
     {
       "title": "Introducing Azure SRE Agent in Azure Managed Grafana: The Dashboard as Command Center",
@@ -1119,15 +1209,6 @@
       "author": "gjayadev"
     },
     {
-      "title": "Evaluate AI Agents in Microsoft Foundry with Quality, Safety, and Task-Level Rubrics",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/evaluate-ai-agents-in-microsoft-foundry-with-quality-safety-and/ba-p/4572665",
-      "published": "2026-11-18T18:29:50+00:00",
-      "summary": "Microsoft Foundry introduces a unified suite of Rubric Evaluators that turn your application specifications, safety policies, and human trace annotations into structured, inspectable LLM-as-a-judge evaluations across quality, safety, and task-level criteria. By the Microsoft Foundry Observability...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "sydneylister"
-    },
-    {
       "title": "Announcing preview of new Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-preview-of-new-azure-dh-ehasv8-vms-based-on-6th-gen/ba-p/4573295",
       "published": "2026-11-18T18:06:46+00:00",
@@ -1144,24 +1225,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "madhurabharadwaj"
-    },
-    {
-      "title": "Designing Systems with Microsoft Decision 1.1 in Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/designing-systems-with-microsoft-decision-1-1-in-microsoft/ba-p/4570228",
-      "published": "2026-11-18T17:52:59+00:00",
-      "summary": "Look closely at any production AI application or multi-step enterprise agent, and a striking pattern emerges: most calls in the system aren't writing essays, summarizing books, or drafting complex code. They are making bounded decisions. Which model tier, tool, or specialist agent should handle...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "JorgeGX"
-    },
-    {
-      "title": "Govern your AI fleet with confidence on Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/govern-your-ai-fleet-with-confidence-on-microsoft-foundry/ba-p/4573980",
-      "published": "2026-11-18T17:20:20+00:00",
-      "summary": "The AI era is lowering the barrier to building agents—teams can go from idea to working prototype faster than ever. But taking agents into production across an enterprise is where the real challenge begins. As agents spread across teams, projects, and subscriptions, organizations need to answer...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "ronglums"
     },
     {
       "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
@@ -2082,15 +2145,6 @@
       "author": "Sudha_Mahajan"
     },
     {
-      "title": "Azure AI Gateway is now generally available: Ship faster, stay in control",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in/ba-p/4572644",
-      "published": "2026-11-17T18:38:47+00:00",
-      "summary": "Today at Microsoft Ignite 2026, we're announcing the general availability of Azure AI Gateway, a fully managed Azure service that lets you set up a single, controlled path from your AI applications and agents to models and tools across providers. Developers build with the models and tools they...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "anishta"
-    },
-    {
       "title": "What’s new in Azure Cosmos DB at Microsoft Ignite 2026",
       "link": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
       "published": "2026-11-17T18:33:17+00:00",
@@ -2149,15 +2203,6 @@
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/what-s-new-in-azure-confidential-computing-ignite-2026/ba-p/4573909",
       "published": "2026-11-17T17:05:44+00:00",
       "summary": "Protecting the workloads that matter most Useful AI depends on the records and expertise that organizations work hardest to protect such as patient information, financial histories, proprietary models and the context an agent uses to act. Customers want to put that information to work without...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "VikasBhatia"
-    },
-    {
-      "title": "Confidential AI at rack scale: Introducing Azure’s Vera Rubin NVL72 technology preview",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/confidential-ai-at-rack-scale-introducing-azure-s-vera-rubin/ba-p/4570354",
-      "published": "2026-11-17T17:05:41+00:00",
-      "summary": "Microsoft is excited to announce a technology preview of Azure Confidential Computing on NVIDIA Vera Rubin NVL72, advancing our joint engineering work with NVIDIA toward future confidential AI offerings. We are starting with Confidential Bare Metal Instances (C-BMI), a first step that brings...",
       "blog": "Confidential Computing",
       "blogId": "azureconfidentialcomputingblog",
       "author": "VikasBhatia"
@@ -2890,24 +2935,6 @@
       "blog": "Messaging on Azure",
       "blogId": "messagingonazureblog",
       "author": "EldertGrootenboer"
-    },
-    {
-      "title": "My Team Is Growing, How Do I Structure Who Gets Access to What?",
-      "link": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-access-control-growing-teams/",
-      "published": "2026-11-02T12:00:45+00:00",
-      "summary": "Your project started with one or two people. Now developers, operators, analysts, and applications all need access to Azure Cosmos DB. Giving everyone the same permissions might feel efficient, but it makes every identity more powerful than its job requires. As your team grows, organize access...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Iria Osara, Sudhanshu Khera"
-    },
-    {
-      "title": "What's new in AKS Automatic: migration, SLAs, and more",
-      "link": "https://blog.aks.azure.com/2026/11/02/automatic-enhancements",
-      "published": "2026-11-02T00:00:00+00:00",
-      "summary": "Explore the latest AKS Automatic improvements: preview migration, a managed system components SLA, native Terraform support, and flexible workload guardrails.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
     }
   ]
 }
