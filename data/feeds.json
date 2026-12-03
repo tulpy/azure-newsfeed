@@ -1,7 +1,61 @@
 {
-  "lastUpdated": "2026-12-02T12:04:19.891707+00:00",
+  "lastUpdated": "2026-12-03T12:04:30.323714+00:00",
   "totalArticles": 326,
   "articles": [
+    {
+      "title": "How to Use GitHub Copilot for SAP Development",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/how-to-use-github-copilot-for-sap-development/ba-p/4577462",
+      "published": "2026-12-03T05:30:00+00:00",
+      "summary": "When I started exploring AI-assisted coding for ABAP, I began with Copilot Chat in Eclipse. Like many developers, I first used the AI coding agent for straightforward generation tasks: creating an ABAP program, drafting an ALV report, preparing a Fiori elements list report, adding a validation, or...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "MonalisaBiswal"
+    },
+    {
+      "title": "Azure-managed certificates for custom domains are now available again in Azure API Management",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-managed-certificates-for-custom-domains-are-now-available/ba-p/4578818",
+      "published": "2026-12-02T22:51:10+00:00",
+      "summary": "We are pleased to announce that the creation of Azure-managed certificates for custom domains in Azure API Management has resumed, effective December 1, 2026. The creation of Azure-managed certificates was temporarily suspended from August 15, 2025, through November 30, 2026. With this capability...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "Sreekanth_Thirthala"
+    },
+    {
+      "title": "Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions",
+      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/",
+      "published": "2026-12-02T22:30:25+00:00",
+      "summary": "Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells Intelligent Terminal v0.3.3301.0 has a clear focus on quality, with dozens of features, fixes, and improvements across agent status, session restoration, shell integration, the sidebar, and the Agent Pane....",
+      "blog": "Windows Command Line",
+      "blogId": "commandline",
+      "author": "Hamza Usmani"
+    },
+    {
+      "title": "Protecting Microsoft's SAP workload with Microsoft Sentinel for SAP: the RISE with SAP chapter",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/protecting-microsoft-s-sap-workload-with-microsoft-sentinel-for/ba-p/4571716",
+      "published": "2026-12-02T19:03:46+00:00",
+      "summary": "Inside Track | Microsoft Digital When infrastructure operations shift, security visibility must evolve with the operating model Four years ago, we told the story of how Microsoft became Customer Zero for using Microsoft Sentinel as the SIEM for its own SAP estate, pairing a then-new product...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "MartinPankraz"
+    },
+    {
+      "title": "Customize Visual Studio with our latest settings updates!",
+      "link": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
+      "published": "2026-12-02T13:00:40+00:00",
+      "summary": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we’ve continued building on it, and we’re excited to share some of the biggest customization updates...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "Ruben Rios"
+    },
+    {
+      "title": "Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/deploy-faster-fix-faster-six-months-of-developer-experience-wins/ba-p/4578665",
+      "published": "2026-12-02T11:28:22+00:00",
+      "summary": "Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App Service works internally to get your app running, understand what it is doing,...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "TulikaC"
+    },
     {
       "title": "Organize Minimal APIs for scale for large production Systems",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/organize-minimal-apis-for-scale-for-large-production-systems/ba-p/4561377",
@@ -28,6 +82,15 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "sanchitmehta"
+    },
+    {
+      "title": "Agents on AKS, part I: Isolated execution with Kata v2",
+      "link": "https://blog.aks.azure.com/2026/11/30/kata-v2",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Explore isolated agent execution on AKS with Kata v2 pod sandboxing, lower memory overhead, and faster guest startup in part I of the Agents on AKS series.",
+      "blog": "AKS Blog",
+      "blogId": "aksblog",
+      "author": "Microsoft"
     },
     {
       "title": "Azure SDK Release (November 2026)",
@@ -1947,24 +2010,6 @@
       "author": "WSilveira"
     },
     {
-      "title": "Generally available: Unified Model API in Azure API Management v2 tiers",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/generally-available-unified-model-api-in-azure-api-management-v2/ba-p/4573991",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "The Unified Model API in Azure API Management is now generally available in v2 tiers, enabling organizations to access and manage AI models from multiple providers through a consistent API interface. This capability simplifies the development of multi-model AI applications by abstracting...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala"
-    },
-    {
-      "title": "What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-functions-and-durable-task-scheduler-at/ba-p/4573933",
-      "published": "2026-11-17T18:57:46+00:00",
-      "summary": "At Microsoft Ignite 2026, we’re announcing a significant set of updates across Azure Functions and Durable Task Framework. The releases cover everything from new integration capabilities and custom containers on Flex Consumption to durable execution for AI applications, enterprise security and...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "nzthiago"
-    },
-    {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
       "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/announcing-the-configuration-manager-connector-for-azure-arc/ba-p/4569994",
       "published": "2026-11-17T18:52:52+00:00",
@@ -2386,15 +2431,6 @@
       "blog": "Analytics on Azure",
       "blogId": "analyticsonazure",
       "author": "Rafia_Aqil"
-    },
-    {
-      "title": "Protecting Microsoft's SAP workload with Microsoft Sentinel for SAP: the RISE with SAP chapter",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/protecting-microsoft-s-sap-workload-with-microsoft-sentinel-for/ba-p/4571716",
-      "published": "2026-11-16T10:04:14+00:00",
-      "summary": "Inside Track | Microsoft Digital When infrastructure operations shift, security visibility must evolve with the operating model Four years ago, we told the story of how Microsoft became Customer Zero for using Microsoft Sentinel as the SIEM for its own SAP estate, pairing a then-new product...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "MartinPankraz"
     },
     {
       "title": "Designing a Reliable AI Workflow on Azure: Production Lessons from Translation Automation",
@@ -2899,42 +2935,6 @@
       "blog": "Azure Cosmos DB Blog",
       "blogId": "cosmosdbblog",
       "author": "Azure Cosmos DB Team"
-    },
-    {
-      "title": "Discover and assess on-premises Network Attached Storage (NAS) shares using Azure Migrate",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/discover-and-assess-on-premises-network-attached-storage-nas/ba-p/4568287",
-      "published": "2026-11-03T10:05:24+00:00",
-      "summary": "Network-attached storage (NAS) holds much of an enterprise’s data; home directories, project shares, media libraries, application data, and analytics datasets, often spanning tens or hundreds of terabytes across protocols and administrative boundaries. Moving this estate to Azure starts not with...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "bapic"
-    },
-    {
-      "title": "From Writing Scripts to Running a Newsroom: A 24-Hour News Station with Microsoft Copilot Harness",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/from-writing-scripts-to-running-a-newsroom-a-24-hour-news/ba-p/4569422",
-      "published": "2026-11-03T08:00:00+00:00",
-      "summary": "Picture an evening commute. You open a page on your phone and hear two anchors delivering a coherent news bulletin. Headlines and timestamps move across the bottom of the screen. Tap a headline and the audio jumps to that story. Tap its source and the original report opens separately. Switch to...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "kinfey"
-    },
-    {
-      "title": "Protect against Brotli CVE-2026-111497 with Azure Web Application Firewall (WAF)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/protect-against-brotli-cve-2026-111497-with-azure-web/ba-p/4567288",
-      "published": "2026-11-02T18:53:26+00:00",
-      "summary": "Google Brotli versions 1.0.3 through 1.2.0 contain a buffer overflow vulnerability in the Brotli decoder, according to the recently published CVE-2026-111497. A remote, unauthenticated attacker can send a crafted Brotli-compressed stream to corrupt decoder memory, expose sensitive memory contents,...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "yuvalpery"
-    },
-    {
-      "title": "Announcing general availability of Geo-Replication on partitioned namespaces for Service Bus Premium",
-      "link": "https://techcommunity.microsoft.com/t5/messaging-on-azure-blog/announcing-general-availability-of-geo-replication-on/ba-p/4569139",
-      "published": "2026-11-02T17:00:00+00:00",
-      "summary": "Today we are excited to announce the general availability of Geo-Replication on partitioned namespaces for Azure Service Bus Premium. You can now combine the throughput benefits of partitioning with the reliability of replicating your messages and metadata to a secondary Azure region. Throughput...",
-      "blog": "Messaging on Azure",
-      "blogId": "messagingonazureblog",
-      "author": "EldertGrootenboer"
     }
   ]
 }
