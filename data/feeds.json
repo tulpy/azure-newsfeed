@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T12:03:48.872884+00:00",
-  "totalArticles": 322,
+  "lastUpdated": "2026-12-05T12:03:22.154607+00:00",
+  "totalArticles": 316,
   "articles": [
     {
       "title": "Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide",
@@ -28,6 +28,15 @@
       "blog": "Visual Studio Blog",
       "blogId": "visualstudio",
       "author": "James Rempt"
+    },
+    {
+      "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/bringing-ai-agents-with-lifelike-avatars-and-natural-voices-into/ba-p/4578035",
+      "published": "2026-12-03T19:59:27+00:00",
+      "summary": "From the Chat Window to the Meeting Room Meetings are essential to how organization share information and make decisions. Some are strategic, while others are routine, such as product walkthroughs and recurring status updates. Routine meetings take up the time of subject-matter expert, often to...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "mhadiputro"
     },
     {
       "title": "Databases on confidential computing: the foundation for sovereign AI",
@@ -1315,15 +1324,6 @@
       "blog": "Planetary Computer",
       "blogId": "microsoft-planetary-computer-blog",
       "author": "BrentEHarris"
-    },
-    {
-      "title": "Introducing Microsoft-Decision-1.1: Build faster, more efficient AI applications with decision model",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/introducing-microsoft-decision-1-1-build-faster-more-efficient/ba-p/4573877",
-      "published": "2026-11-18T18:48:22+00:00",
-      "summary": "As AI applications evolve from simple chat experiences into complex, agentic systems, developers are rethinking how they use models. Rather than relying on a single large language model for every task, they're increasingly building applications that combine specialized models, each optimized for a...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Saumil-Shrivastava"
     },
     {
       "title": "Announcing preview of new Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors",
@@ -2845,60 +2845,6 @@
       "blog": "Azure DevOps Blog",
       "blogId": "azuredevops",
       "author": "Josef Sin"
-    },
-    {
-      "title": "Build an AI-assisted invoice approval workflow with Power Automate and AI Builder",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/build-an-ai-assisted-invoice-approval-workflow-with-power/ba-p/4569292",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Difficulty: Intermediate Your team receives invoice PDFs by email. Before approving them, someone needs to find the purchase order, compare the amount, and make sure the invoice has not already been registered. The next invoice starts the same sequence again. If your company already uses Power...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "MinseokSong"
-    },
-    {
-      "title": "Introducing the AKS managed default domain",
-      "link": "https://blog.aks.azure.com/2026/11/05/aks-managed-default-domain",
-      "published": "2026-11-05T00:00:00+00:00",
-      "summary": "Use the AKS managed default domain to expose workloads over HTTPS with managed DNS and an automatically renewed, publicly trusted TLS certificate on Azure.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "Route summarization in Azure Route Server",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/route-summarization-in-azure-route-server/ba-p/4569901",
-      "published": "2026-11-04T22:57:47+00:00",
-      "summary": "Why hybrid networks need native routing policy Hybrid networks connect remote sites across multiple routing domains to an Azure Virtual Network (VNet). As these environments grow, you need a consistent way to control which routes Azure Route Server learns and advertises at the VNet boundary. That...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Fabrizio-Ferri"
-    },
-    {
-      "title": "Intelligent Terminal 0.3: A new way to manage your tabs and agents",
-      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-a-new-way-to-see-and-manage-your-tabs-and-agents/",
-      "published": "2026-11-04T22:00:48+00:00",
-      "summary": "This is the biggest update to Intelligent Terminal since we launched. This release introduces the new sidebar for managing your tabs and agents, including recent agent sessions and agents running in other terminal windows. You also get rich tab information you can customize, global search, and a...",
-      "blog": "Windows Command Line",
-      "blogId": "commandline",
-      "author": "Hamza Usmani"
-    },
-    {
-      "title": "Can Fabric Copilot Run on a Separate Capacity?",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/can-fabric-copilot-run-on-a-separate-capacity/ba-p/4570365",
-      "published": "2026-11-04T20:38:19+00:00",
-      "summary": "Microsoft Cloud Architects: Yassine El Ouardi and Rafia Aqil Customer question: Can we bill our team’s Fabric Copilot usage to a separate capacity while keeping data processing and reporting on our existing capacity? Answer: Yes. An organization can designate a Fabric capacity for Copilot usage and...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil"
-    },
-    {
-      "title": "Addressing PHP2Shell CVE-2026-109618 and CVE-2026-109619: upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-php2shell-cve-2026-109618-and-cve-2026-109619-upgrade/ba-p/4566623",
-      "published": "2026-11-04T15:56:30+00:00",
-      "summary": "Written in collaboration with yuvalpery​ and Gunjan Jain​ Introduction Today, two critical remote code execution (RCE) vulnerabilities were disclosed in PHP. We strongly recommend that customers upgrade to a patched version of PHP as soon as possible. Upgrading is the only way to fully remediate...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "saikishor"
     }
   ]
 }
