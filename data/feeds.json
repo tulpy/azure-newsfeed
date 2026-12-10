@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-09T12:04:01.620252+00:00",
-  "totalArticles": 317,
+  "lastUpdated": "2026-12-10T12:04:06.045763+00:00",
+  "totalArticles": 316,
   "articles": [
+    {
+      "title": "Aspire skills are now an agent plugin",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/",
+      "published": "2026-12-09T20:22:26+00:00",
+      "summary": "In Aspire 17.0, aspire agent init registers an Aspire plugin in your coding agent's settings instead of copying skill files into your repo. Your agent gets skill updates through its normal plugin updates, and your team can add its own plugins. The post Aspire skills are now an agent plugin appeared...",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "Ella Hathaway"
+    },
     {
       "title": "Taking Azure SRE Agent beyond ServiceNow incidents",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/taking-azure-sre-agent-beyond-servicenow-incidents/ba-p/4580457",
@@ -10,6 +19,24 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "NazeefMallick"
+    },
+    {
+      "title": "Resolve GitHub EMU Username Conflicts with Microsoft Entra ID",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/resolve-github-emu-username-conflicts-with-microsoft-entra-id/ba-p/4576284",
+      "published": "2026-12-09T05:30:00+00:00",
+      "summary": "GitHub Enterprise Managed Users (EMU) has become the default choice for many enterprises that want their developer identities to be fully governed by Microsoft Entra ID. Users are created, updated and deprovisioned through SCIM, and nobody has to manage a separate set of GitHub identities. It works...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "shishirgarde"
+    },
+    {
+      "title": "Public Preview: Azure Artifact Validation Service – Self-Serve Validation for VM Images",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/public-preview-azure-artifact-validation-service-self-serve/ba-p/4573178",
+      "published": "2026-12-09T01:15:27+00:00",
+      "summary": "Azure Compute Blog · ~3 min read Today, we're excited to announce the preview of Azure Artifact Validation Service, a validation service to easily allow you to test your VM images for security and quality issues before deploying them on Azure. With this new service, VM image publishers and...",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "vishalv06"
     },
     {
       "title": "December patches for Azure DevOps Server",
@@ -2100,15 +2127,6 @@
       "author": "Sandeep-Raichura"
     },
     {
-      "title": "Public Preview: Azure Artifact Validation – Self-Serve Validation for VM Images",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/public-preview-azure-artifact-validation-self-serve-validation/ba-p/4573178",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Azure Compute Blog · ~3 min read We're excited to announce the public preview of Azure Platform Validation. With this new service, VM image publishers and enterprise platform teams can run Azure's certification-grade quality and security checks on their images in their own Azure subscriptions, at...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "vishalv06"
-    },
-    {
       "title": "Introducing Azure Baseline Security Mode: A simpler path to secure-by-default Azure environments",
       "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/introducing-azure-baseline-security-mode-a-simpler-path-to/ba-p/4573056",
       "published": "2026-11-17T20:00:00+00:00",
@@ -2827,33 +2845,6 @@
       "blog": "Linux & Open Source",
       "blogId": "linuxandopensourceblog",
       "author": "FloraTaagen"
-    },
-    {
-      "title": "Copilot in Visual Studio Just Got a Major Upgrade",
-      "link": "https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/",
-      "published": "2026-11-10T08:00:35+00:00",
-      "summary": "Copilot Chat in Visual Studio just got a new engine. Starting with Visual Studio 2026 version 18.12, it runs on the Microsoft Copilot SDK developed by GitHub, the same technology powering GitHub Copilot CLI, the GitHub Copilot app, and VS Code. It’s on by default, and it’s a major upgrade: same...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Dalia Abo Sheasha"
-    },
-    {
-      "title": "Granular control with scoped enforcement actions in Azure Policy for AKS",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/granular-control-with-scoped-enforcement-actions-in-azure-policy/ba-p/4571773",
-      "published": "2026-11-09T18:34:10+00:00",
-      "summary": "Azure Policy for AKS now supports scoped enforcement actions. This feature allows you to define the enforcement action (deny, audit, or warn) with the enforcement point where that action is applied. With Validating Admission Policy (VAP) now generally available, customers gain a new enforcement...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "stevenbucher"
-    },
-    {
-      "title": "Do AI coding agents care about SemVer?",
-      "link": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-care-about-semver/",
-      "published": "2026-11-09T16:01:03+00:00",
-      "summary": "We gave AI coding agents the same breaking upgrade twice. Labeled 2.0.0, Claude Sonnet 5.5 checked it in all 10 runs. Labeled 1.4.3, it checked in two and often left the app broken. Nearly 1,000 runs show which agents still read your version numbers, and what a patch label talks them out of.",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz"
     }
   ]
 }
